@@ -6,8 +6,8 @@ squad.Bulletin.title: ""
 squad.Bulletin.topic: ""
 squad.Bulletin.abstract: ""
 squad.Bulletin.authorAgent: "{agent_name}"
-squad.Bulletin.dateCreated: ""
-squad.Bulletin.dateUpdated: ""
+squad.Bulletin.createdDate: ""
+squad.Bulletin.updatedDate: ""
 squad.Bulletin.relatedToId:
 ---
 

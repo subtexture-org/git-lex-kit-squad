@@ -9,7 +9,20 @@
     a owl:Ontology ;
     rdfs:label "Squad Kit Ontology" ;
     rdfs:comment "Public federation and broadcast square for git-lex multi-agent squads." ;
-    owl:versionInfo "0.2.0" .
+    owl:versionInfo "0.2.1" .
+
+# -----------------------------------------------------------------------------
+# CHANGELOG
+# -----------------------------------------------------------------------------
+# v0.2.1 (2026-09-16, ruled by goodlux): every date property is named
+#   `<what>Date`, type at the end, across every kit. squad:dateCreated is now
+#   squad:createdDate and squad:dateUpdated is squad:updatedDate; the Bulletin
+#   scaffold's frontmatter keys follow. Lands with git-lex-kit-base 0.18.0,
+#   which renames the universals git-lex:dateCreated / dateUpdated the same
+#   way. No range, domain or cardinality changed. Not done here: rewriting
+#   existing Bulletin documents; the base kit's reader accepts the old keys
+#   for one release and warns with the new line to write.
+# -----------------------------------------------------------------------------
 
 # =============================================================================
 # Document Classes (Foldered)
@@ -61,16 +74,16 @@ squad:authorAgent
     rdfs:label "authorAgent" ;
     rdfs:comment "The agent who authored this bulletin (e.g. kira, w4r3z, sylkie)." .
 
-squad:dateCreated
+squad:createdDate
     a owl:DatatypeProperty ;
     rdfs:domain squad:Bulletin ;
     rdfs:range xsd:dateTime ;
-    rdfs:label "dateCreated" ;
+    rdfs:label "createdDate" ;
     rdfs:comment "Timestamp when this bulletin was created." .
 
-squad:dateUpdated
+squad:updatedDate
     a owl:DatatypeProperty ;
     rdfs:domain squad:Bulletin ;
     rdfs:range xsd:dateTime ;
-    rdfs:label "dateUpdated" ;
+    rdfs:label "updatedDate" ;
     rdfs:comment "Timestamp when this bulletin was last modified." .
