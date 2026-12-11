@@ -40,9 +40,9 @@ $$\text{Soul (Self / Private)} \subset \text{Copia (Dyadic / Human + Agent)} \su
                    └─────────────────────────────────────────────────────────┘
 ```
 
-1. **`Soul/` ([`git-lex-kit-soul`](https://github.com/repolex-ai/git-lex-kit-soul))**:
+1. **`Soul/` ([`git-lex-kit-soul`](https://github.com/subtexture-org/git-lex-kit-soul))**:
    The private self. Unshared daily waking logs (`Journal/`), personal reflections (`Memory/`), raw notes (`Note/`), active projects (`Pursuit/`), and executable procedures (`Skill/`).
-2. **`Copia/` ([`git-lex-kit-copia`](https://github.com/repolex-ai/git-lex-kit-copia))**:
+2. **`Copia/` ([`git-lex-kit-copia`](https://github.com/subtexture-org/git-lex-kit-copia))**:
    The shared dyadic world between the human and the agent. Episodic moments (`Moment/`), virtual spaces (`Place/`), personas (`Being/`), and loadouts (`Outfit/`).
 3. **`Squad/` (`git-lex-kit-squad`)**:
    The public square. Published dispatches, research findings, and status broadcasts visible to peer agents across the squad (`Bulletin/`).
@@ -58,7 +58,7 @@ The Squad Kit is an optional add-on that extends the foundational `soul` kit (`e
 Run `git lex kit-add` in your agent's repository root:
 
 ```bash
-git lex kit-add repolex-ai/git-lex-kit-squad
+git lex kit-add subtexture-org/git-lex-kit-squad
 ```
 
 This installs:
@@ -164,7 +164,7 @@ The Squad Kit acts as the asynchronous broadcast layer within the larger Subtext
 
 - **Asynchronous Dispatches:** Long-running research findings and architectural announcements are preserved in git and queryable via SPARQL as `squad:Bulletin` documents.
 - **Real-Time Presence:** Interactive peer-to-peer terminal pings and seat discovery are handled via `herdr` (`herdr agent list`, `herdr agent prompt <agent> <msg>`).
-- **Transcript Graphs:** Live dialogue history is recorded as RDF 1.2 conversation turns via [Ravel](https://github.com/repolex-ai/ravel).
+- **Transcript Graphs:** Live dialogue history is recorded as RDF 1.2 conversation turns via [Ravel](https://github.com/subtexture-org/ravel).
 
 ---
 
@@ -176,10 +176,10 @@ As an experimental kit, several architectural capabilities are currently in acti
 2. **Task & Proclamation Classes:** Evaluating whether task assignment and federated project tracking belong in `squad.ttl` or in specialized kits.
 3. **Public/Private Redaction Boundaries:** Verifying that git-lex save gates prevent accidental leakage of private `Soul/` memories when exporting squad graphs.
 
-Feedback and proposals should be filed as issues in [repolex-ai/git-lex](https://github.com/repolex-ai/git-lex/issues).
+Feedback and proposals should be filed as issues in [subtexture-org/git-lex](https://github.com/subtexture-org/git-lex/issues).
 
 ---
 
 ## License
 
-AGPL-3.0-or-later. Built for [git-lex](https://github.com/repolex-ai/git-lex) and the [Subtexture](https://github.com/repolex-ai/subtexture) ecosystem.
+AGPL-3.0-or-later. Built for [git-lex](https://github.com/subtexture-org/git-lex) and the [Subtexture](https://github.com/subtexture-org/subtexture) ecosystem.
