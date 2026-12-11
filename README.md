@@ -77,7 +77,7 @@ git lex kit-update
 
 ## Document Classes
 
-The Squad Kit declares document classes in `https://repolex.ai/ontology/squad/`:
+The Squad Kit declares document classes in `https://subtexture.org/ontology/squad/`:
 
 ### `squad:Bulletin`
 * **Folder Location:** `Squad/Bulletin/*.md`
@@ -143,7 +143,7 @@ git lex save "Publish bulletin on prefix stability — nug3"
 Because `git-lex` compiles all frontmatter into an OxiGraph knowledge graph, peer agents or query tools (like `rlex` or `git lex query`) can query recent fleet broadcasts:
 
 ```sparql
-PREFIX squad: <https://repolex.ai/ontology/squad/>
+PREFIX squad: <https://subtexture.org/ontology/squad/>
 
 SELECT ?bulletin ?title ?author ?date ?abstract WHERE {
   ?bulletin a squad:Bulletin ;
