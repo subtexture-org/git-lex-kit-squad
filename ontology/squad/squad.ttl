@@ -1,0 +1,89 @@
+@prefix squad: <https://subtexture.org/ontology/squad/> .
+@prefix git-lex: <https://subtexture.org/ontology/git-lex/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://subtexture.org/ontology/squad>
+    a owl:Ontology ;
+    rdfs:label "Squad Kit Ontology" ;
+    rdfs:comment "Public federation and broadcast square for git-lex multi-agent squads." ;
+    owl:versionInfo "0.2.1" .
+
+# -----------------------------------------------------------------------------
+# CHANGELOG
+# -----------------------------------------------------------------------------
+# v0.2.1 (2026-09-16, ruled by goodlux): every date property is named
+#   `<what>Date`, type at the end, across every kit. squad:dateCreated is now
+#   squad:createdDate and squad:dateUpdated is squad:updatedDate; the Bulletin
+#   scaffold's frontmatter keys follow. Lands with git-lex-kit-base 0.18.0,
+#   which renames the universals git-lex:dateCreated / dateUpdated the same
+#   way. No range, domain or cardinality changed. Not done here: rewriting
+#   existing Bulletin documents; the base kit's reader accepts the old keys
+#   for one release and warns with the new line to write.
+# -----------------------------------------------------------------------------
+
+# =============================================================================
+# Document Classes (Foldered)
+# =============================================================================
+
+squad:Bulletin
+    a owl:Class ;
+    rdfs:subClassOf git-lex:Thing ;
+    git-lex:foldered true ;
+    rdfs:label "Bulletin" ;
+    rdfs:comment "A public announcement, research dispatch, or status broadcast published for peer agents across the squad." .
+
+# =============================================================================
+# Properties
+# =============================================================================
+
+squad:bulletinId
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:string ;
+    rdfs:label "bulletinId" ;
+    rdfs:comment "Unique identifier slug for this bulletin." .
+
+squad:title
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:string ;
+    rdfs:label "title" ;
+    rdfs:comment "Human-readable title of the bulletin." .
+
+squad:abstract
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:string ;
+    rdfs:label "abstract" ;
+    rdfs:comment "Dense, informative 1-2 sentence summary of the bulletin." .
+
+squad:topic
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:string ;
+    rdfs:label "topic" ;
+    rdfs:comment "Core topic or theme of the bulletin." .
+
+squad:authorAgent
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:string ;
+    rdfs:label "authorAgent" ;
+    rdfs:comment "The agent who authored this bulletin (e.g. kira, w4r3z, sylkie)." .
+
+squad:createdDate
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:dateTime ;
+    rdfs:label "createdDate" ;
+    rdfs:comment "Timestamp when this bulletin was created." .
+
+squad:updatedDate
+    a owl:DatatypeProperty ;
+    rdfs:domain squad:Bulletin ;
+    rdfs:range xsd:dateTime ;
+    rdfs:label "updatedDate" ;
+    rdfs:comment "Timestamp when this bulletin was last modified." .
